@@ -35,6 +35,11 @@ However, using a secret password is of course not a good solution for companies.
 
 Some employees might feel like they are insulting their boss by doubting them or be afraid of being blamed if a real payment is late. The rule only works if the company makes it clear that checking is always right, even when the request is real.
 
+# References
+
+- Styrelsen for Samfundssikkerhed. (April 23, 2024). Hackere misbruger generativ AI. https://samsik.dk/cyb-publikationer/hackere-misbruger-generativ-ai/
+
+- Politiet. (n.d.). Undgå at blive svindlet med kunstig intelligens. https://politi.dk/anmeld-kriminalitet/digital-kriminalitet/undgaa-at-blive-svindlet-med-kunstig-intelligens
 
 
 

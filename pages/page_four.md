@@ -29,3 +29,15 @@ The sources that I found don't say exactly how the scammers made the voice, whic
 
 ### How they are connected:
 Public recordings are fed into an AI voice tool. The tool makes a fake voice. The scammers use that voice on a phone call to an employee. If the employee believes it, the employee makes a bank transfer to the scammers. Every link depends on the one before it, so stopping any one of them can stop the scam.
+
+
+# References
+
+- Dansk Industri. (October 29, 2026). DI-medarbejder forsøgt svindlet med Sandahls stemme. https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme/
+
+- European Securities and Markets Authority. (January 2026). Online financial frauds and scams in an AI world. https://www.esma.europa.eu/sites/default/files/2026-01/Online_financial_frauds_and_scams_in_an_AI_world_DA_DK.pdf
+
+- OECD.AI. (October 29, 2026). AI-generated voice used in attempted fraud against Danish industry group. https://oecd.ai/en/incidents/2026-10-29-ad0d
+
+- Wolfcore. (n.d.). What is CEO fraud? How fake-boss payment scams work and how to stop them. https://wolfcore.co.uk/resources/social-engineering/ceo-fraud/
+
