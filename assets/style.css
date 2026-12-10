@@ -249,7 +249,7 @@ main img {
   font-size: 3rem;
   pointer-events: none;   /* clicks go through it */
   z-index: 10;
-  animation: walk 20s linear infinite;
+  animation: walk 40s linear infinite;
 }
 
 @keyframes walk {
@@ -264,4 +264,8 @@ main img {
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(15px); }
   to   { opacity: 1; transform: none; }
+}
+
+body {
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='26' font-size='26'>🐢</text></svg>") 16 16, auto;
 }
