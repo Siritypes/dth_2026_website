@@ -241,3 +241,18 @@ main img {
   align-self: center;
   margin: 0;
 }
+
+.walker {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  font-size: 3rem;
+  pointer-events: none;   /* clicks go through it */
+  z-index: 10;
+  animation: walk 20s linear infinite;
+}
+
+@keyframes walk {
+  from { transform: translateX(-100px); }
+  to   { transform: translateX(100vw); }
+}
