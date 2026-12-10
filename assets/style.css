@@ -253,6 +253,6 @@ main img {
 }
 
 @keyframes walk {
-  from { transform: translateX(-100px); }
-  to   { transform: translateX(100vw); }
+  from { transform: translateX(-100px) scaleX(-1); }
+  to   { transform: translateX(100vw) scaleX(-1); }
 }
